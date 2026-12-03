@@ -46,7 +46,13 @@ SQL techniques used:
 
 ## Power BI Dashboards
 
-### 1. Business Performance
+The project contains three interactive dashboard pages:
+
+### 1. Health-Tech Business Performance Dashboard
+
+![Health-Tech Business Performance Dashboard](<dashboard-screenshots/Health-Tech Business Performance Dashboard.png>)
+
+Key metrics:
 - Total revenue
 - Total customers
 - Paid orders
@@ -54,7 +60,11 @@ SQL techniques used:
 - Revenue by plan type
 - Customers by acquisition channel
 
-### 2. Customer Funnel
+### 2. Customer Acquisition & Conversion Funnel
+
+![Customer Acquisition & Conversion Funnel](<dashboard-screenshots/Customer Acquisition & Conversion Funnel.png>)
+
+Key metrics:
 - Total leads
 - Unique lead customers
 - Lead conversion rate
@@ -62,7 +72,11 @@ SQL techniques used:
 - Programme customers
 - Trial-to-programme conversion
 
-### 3. Consultation Operations
+### 3. Consultation Operations & Performance Dashboard
+
+![Consultation Operations & Performance Dashboard](<dashboard-screenshots/Consultation Operations & Performance Dashboard.png>)
+
+Key metrics:
 - Total consultations
 - Completed and cancelled consultations
 - No-show consultations
@@ -73,11 +87,13 @@ SQL techniques used:
 ## Key Business Findings
 
 ### Revenue Performance
+
 - Total recognised revenue: ₹35,74,682.
 - The 12-Week Programme contributed the largest revenue share.
 - The 24-Week Programme generated higher average revenue per paid order than the other plans.
 
 ### Customer Funnel
+
 - 617 total lead records.
 - 524 unique lead customers.
 - Lead conversion rate: 32.8%.
@@ -86,6 +102,7 @@ SQL techniques used:
 - Actual trial-to-programme conversion rate: 13.2%.
 
 ### Consultation Operations
+
 - 559 total consultations.
 - 341 completed consultations.
 - 82 cancelled consultations.
